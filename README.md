@@ -1,5 +1,5 @@
 # Countdown Timer ⏰
-A beautiful and responsive flip countdown timer built with HTML, CSS, and JavaScript.
+An interactive and elegant countdown timer built with HTML, CSS, and JavaScript. Features a beautiful user interface with animated flip-digit effects to display remaining time.
 
 ## ✨ Features
 - **🎯 Flip Animation** - Beautiful flip-card animation for digits
