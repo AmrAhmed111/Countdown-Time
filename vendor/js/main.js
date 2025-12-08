@@ -1,11 +1,9 @@
 // The End Of Year Date To Countdown Date
-
 document.addEventListener('DOMContentLoaded', () => {
     // Unix timestamp (in seconds) to count down to
-    var toDayFromNow = (new Date("Dec 31, 2025 23:59:59").getTime() / 1000) + (3600 / 60 / 60 / 24) - 1;
+    var toDayFromNow = (new Date(`Dec 31, ${new Date().getFullYear()} 23:59:59`).getTime() / 1000);
     // Set Up FlipDown
     var flipdown = new FlipDown(toDayFromNow)
-
     // Start The Count Down
     .start()
     // Do Something When The Countdown Ends
