@@ -1,18 +1,30 @@
-# Countdown Timer ⏰
-An interactive and elegant countdown timer built with HTML, CSS, and JavaScript. Features a beautiful user interface with animated flip-digit effects to display remaining time.
+# Countdown timer
 
-## ✨ Features
-- **🎯 Flip Animation** - Beautiful flip-card animation for digits
-- **🎨 Modern Design** - Clean and elegant UI with custom fonts
-- **⚡ Lightweight** - Fast loading and optimized performance
+A countdown to the end of the current year, shown with flip-card digits.
 
-## 🛠️ Technologies Used
-- **HTML5** - Semantic markup structure
-- **CSS3** - Modern styling and animations
-- **JavaScript** - Timer logic and interactivity
-- **Flipdown.js** - Flip animation library
-- **Google Fonts** - Poppins & Open Sans fonts
-- **Font Awesome** - Icon library
+**Demo:** https://amrahmed111.github.io/Countdown-Time/
 
-## 🚀 Demo
-https://amrahmed111.github.io/Countdown-Time/
+## Features
+
+- Counts days, hours, minutes and seconds down to 31 December, 23:59:59 of the current year
+- Flip animation on each digit (Flipdown.js)
+- Shows "Timer is ended" when it reaches zero
+- Font Awesome icons, custom web fonts
+
+## Stack
+
+HTML, CSS and JavaScript. Flipdown.js for the flip animation. No build step.
+
+## Run locally
+
+```bash
+git clone https://github.com/AmrAhmed111/Countdown-Time.git
+cd Countdown-Time
+python3 -m http.server 8000
+```
+
+Open `http://localhost:8000`. The target date is set in `vendor/js/main.js`.
+
+## What it demonstrates
+
+Wiring a third party component to a page, and keeping a live timer in sync with the clock.
